@@ -1,3 +1,6 @@
+<h1 align="center">This Wiki is Under Construction ...</h1>
+<br><br>
+
 # Purpose of this Wiki
 This Wiki has a page for each type of function with complete descriptions explaining how they work.
 
